@@ -20,6 +20,7 @@ From IT Support to Cyber Security
 
 - [Skills Tracker](skills.md): what I can do and how well
 - [Projects & Labs](projects.md): hands-on work with write-ups
+- [Troubleshooting Practice](troubleshooting/): simulated service desk tickets, solved step by step
 - [Weekly Logs](weekly/): what I learned each week ([template](templates/weekly-template.md))
 
 ## 📅 Weekly Logs
@@ -27,6 +28,7 @@ From IT Support to Cyber Security
 | Week | Highlights |
 | --- | --- |
 | [2026-W50](weekly/2026-W50.md) | Passed AZ-900, started this learning log |
+| [2026-W51](weekly/2026-W51.md) | File share access ticket, least privilege |
 
 ## 📫 Contact
 
